@@ -1,0 +1,413 @@
+{
+  "objects": [
+    {
+      "id": 1,
+      "name": "Infant and crawling room",
+      "dept": "Nursery department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["Includes bathing room and milk preparation room"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 2,
+      "name": "Age 2-3 children room",
+      "dept": "Nursery department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["Provide hand-washing and toilet accessible directly from the room"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 3,
+      "name": "Age 4-5 children room",
+      "dept": "Nursery department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["Provide hand-washing and toilet accessible directly from the room"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 4,
+      "name": "Playroom",
+      "dept": "Nursery department",
+      "core": 0,
+      "area_m2": 132,
+      "notes": ["Plan to be used integrally with deck space"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 5,
+      "name": "Nursery kitchen",
+      "dept": "Nursery department",
+      "core": 0,
+      "area_m2": 60,
+      "notes": ["Provide an entrance directly from outside"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 6,
+      "name": "Nursery staff room",
+      "dept": "Nursery department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Face the nursery entrance with reception counter", "Also face the outdoor playground"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 7,
+      "name": "Nursery entrance",
+      "dept": "Nursery department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Nursery-only entrance accessed from entrance hall", "Provide shoe lockers and stroller space"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 8,
+      "name": "Entrance hall",
+      "dept": "Common department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Provide windbreak room", "Three-story atrium"],
+      "recommand_floor": ["1F", "2F", "3F"]
+    },
+    {
+      "id": 9,
+      "name": "Windbreak room",
+      "dept": "Common department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Located at main entrance as vestibule to entrance hall"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 10,
+      "name": "Cafe",
+      "dept": "Common department",
+      "core": 0,
+      "area_m2": 78,
+      "notes": ["Provide tables, chairs, and counter", "Long side of the room faces the event plaza"],
+      "recommand_floor": ["1F"]
+    },
+    {
+      "id": 11,
+      "name": "Administration office",
+      "dept": "Common department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Provide information counter facing entrance hall", "Include workspace for about six staff and a small reception corner"],
+      "recommand_floor": ["1F", "2F"]
+    },
+    {
+      "id": 12,
+      "name": "Training room",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 252,
+      "notes": ["Column-free space with ceiling height 6m or more", "Face dedicated rooftop deck space"],
+      "recommand_floor": ["3F"]
+    },
+    {
+      "id": 13,
+      "name": "Locker room (male)",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["Male locker room", "Provide shower facilities"],
+      "recommand_floor": ["3F"]
+    },
+    {
+      "id": 14,
+      "name": "Locker room (female)",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["Female locker room", "Provide shower facilities"],
+      "recommand_floor": ["3F"]
+    },
+    {
+      "id": 15,
+      "name": "Cooking practice room",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Provide preparation room", "Provide four 1m x 3m cooking tables"],
+      "recommand_floor": ["1F", "2F"]
+    },
+    {
+      "id": 16,
+      "name": "Instructor waiting room",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Locate near the training room"],
+      "recommand_floor": ["3F"]
+    },
+    {
+      "id": 17,
+      "name": "Workroom A",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 72,
+      "notes": ["Multi-purpose room usable for yoga and gymnastics", "Total area with Workroom B about 150 m2"],
+      "recommand_floor": ["2F", "3F"]
+    },
+    {
+      "id": 18,
+      "name": "Workroom B",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 72,
+      "notes": ["Multi-purpose room usable for yoga and gymnastics", "Total area with Workroom A about 150 m2"],
+      "recommand_floor": ["2F", "3F"]
+    },
+    {
+      "id": 19,
+      "name": "Assembly hall",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 42,
+      "notes": ["Accommodate about 90 people", "Plan movable partition so that the room can be divided into two spaces"],
+      "recommand_floor": ["2F"]
+    },
+    {
+      "id": 20,
+      "name": "Lounge",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 36,
+      "notes": ["Also used as foyer for the assembly hall"],
+      "recommand_floor": ["2F"]
+    },
+    {
+      "id": 21,
+      "name": "Meeting room A",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["One of three meeting rooms totaling about 140 m2"],
+      "recommand_floor": ["2F", "3F"]
+    },
+    {
+      "id": 22,
+      "name": "Meeting room B",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["One of three meeting rooms totaling about 140 m2"],
+      "recommand_floor": ["2F", "3F"]
+    },
+    {
+      "id": 23,
+      "name": "Meeting room C",
+      "dept": "Community department",
+      "core": 0,
+      "area_m2": 48,
+      "notes": ["One of three meeting rooms totaling about 140 m2"],
+      "recommand_floor": ["2F", "3F"]
+    },
+    {
+      "id": 24,
+      "name": "Mechanical room",
+      "dept": "Common department",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Indoor equipment space according to adopted equipment plan"],
+      "recommand_floor": ["1F", "2F", "3F"]
+    },
+    {
+      "id": 25,
+      "name": "Parking and bicycle space",
+      "dept": "OUTDOOR",
+      "core": 0,
+      "area_m2": 24,
+      "notes": [
+        "Flat parking for 1 wheelchair user, 1 general car, 3 management/service cars",
+        "Flat bicycle parking for 10 or more bicycles"
+      ],
+      "recommand_floor": ["SITE"]
+    },
+    {
+      "id": 26,
+      "name": "Playground",
+      "dept": "OUTDOOR",
+      "core": 0,
+      "area_m2": 180,
+      "notes": [
+        "Outdoor playground for nursery",
+        "Include area to inscribe a 5 m diameter circle",
+        "Include eaves-covered area, outdoor terrace, foot-washing and hand-washing facilities, shoe lockers and planting",
+        "Provide a door for direct access to the park",
+        "Provide three or more play equipment items"
+      ],
+      "recommand_floor": ["SITE"]
+    },
+    {
+      "id": 27,
+      "name": "Event plaza",
+      "dept": "OUTDOOR",
+      "core": 0,
+      "area_m2": 198,
+      "notes": ["Outdoor event plaza for local events", "Roof overhang area not included in floor area"],
+      "recommand_floor": ["SITE"]
+    },
+    {
+      "id": 28,
+      "name": "Rooftop deck",
+      "dept": "OUTDOOR",
+      "core": 0,
+      "area_m2": 24,
+      "notes": ["Dedicated rooftop deck space adjacent to training room", "Used for casual rest"],
+      "recommand_floor": ["RF"]
+    },
+    {
+      "id": 29,
+      "name": "ELEV",
+      "dept": "CORE",
+      "core": 1,
+      "area_m2": 6,
+      "notes": [],
+      "recommand_floor": ["1F", "2F", "3F"]
+    },
+    {
+      "id": 30,
+      "name": "STAIR",
+      "dept": "CORE",
+      "core": 1,
+      "area_m2": 6,
+      "notes": [],
+      "recommand_floor": ["1F", "2F", "3F"]
+    },
+    {
+      "id": 31,
+      "name": "PS",
+      "dept": "CORE",
+      "core": 1,
+      "area_m2": 6,
+      "notes": [],
+      "recommand_floor": ["1F", "2F", "3F"]
+    }
+  ],
+  "adjacency": [
+    {
+      "id": 1,
+      "a": "Nursery entrance",
+      "b": "Entrance hall",
+      "type": "MUST"
+    },
+    {
+      "id": 2,
+      "a": "Nursery staff room",
+      "b": "Nursery entrance",
+      "type": "MUST"
+    },
+    {
+      "id": 3,
+      "a": "Nursery staff room",
+      "b": "Playground",
+      "type": "MUST"
+    },
+    {
+      "id": 4,
+      "a": "Windbreak room",
+      "b": "Entrance hall",
+      "type": "MUST"
+    },
+    {
+      "id": 5,
+      "a": "Administration office",
+      "b": "Entrance hall",
+      "type": "MUST"
+    },
+    {
+      "id": 6,
+      "a": "Cafe",
+      "b": "Event plaza",
+      "type": "MUST"
+    },
+    {
+      "id": 7,
+      "a": "Training room",
+      "b": "Rooftop deck",
+      "type": "MUST"
+    },
+    {
+      "id": 8,
+      "a": "Playroom",
+      "b": "Playground",
+      "type": "MUST"
+    },
+    {
+      "id": 9,
+      "a": "Workroom A",
+      "b": "Workroom B",
+      "type": "WANT"
+    },
+    {
+      "id": 10,
+      "a": "Meeting room A",
+      "b": "Meeting room B",
+      "type": "WANT"
+    },
+    {
+      "id": 11,
+      "a": "Meeting room B",
+      "b": "Meeting room C",
+      "type": "WANT"
+    },
+    {
+      "id": 12,
+      "a": "Meeting room A",
+      "b": "Meeting room C",
+      "type": "WANT"
+    }
+  ],
+  "site_zoning": {
+    "site_constraints": {
+      "sunlight_best_direction": "south",
+      "main_approach_direction": "north",
+      "quiet_sides": ["south", "west"],
+      "noisy_sides": ["north", "east"],
+      "park_contact_sides": ["south", "west"],
+      "road_contact_sides": ["north", "east"],
+      "use_zone": "second-class residential zone",
+      "fire_zone": "fire prevention zone",
+      "building_coverage_ratio_limit_percent": 80,
+      "floor_area_ratio_limit_percent": 300,
+      "target_common_void_ratio_per_floor": "0.30-0.35"
+    },
+    "recommended_zones": [
+      {
+        "target": "Nursery department",
+        "recommended_side": "south-west",
+        "reason": "To adjoin the park on the south and west sides, ensuring good sunlight and a quiet environment for childcare and the outdoor playground."
+      },
+      {
+        "target": "Playground",
+        "recommended_side": "south-west",
+        "reason": "To connect directly to the disaster-prevention park and make the most of sunlight and greenery."
+      },
+      {
+        "target": "Main building entrance and Entrance hall",
+        "recommended_side": "north or east",
+        "reason": "To face the public roads for good visibility and convenient access from the city side."
+      },
+      {
+        "target": "Cafe and Event plaza",
+        "recommended_side": "south or west",
+        "reason": "To open toward the park side and create a continuous outdoor event space with good views."
+      },
+      {
+        "target": "Community department",
+        "recommended_side": "south and west upper floors",
+        "reason": "To secure pleasant views over the park while separating from the noisier road sides."
+      },
+      {
+        "target": "Parking and bicycle space",
+        "recommended_side": "north or east",
+        "reason": "To arrange near the road for easy vehicle access while keeping the park-side environment pedestrian-friendly."
+      }
+    ]
+  }
+}
